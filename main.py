@@ -1,8 +1,5 @@
-def main():
+def main() -> None:
     print("Hello from uneffable!")
-
-
-
 
 
 # A comment
