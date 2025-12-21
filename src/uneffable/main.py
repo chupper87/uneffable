@@ -1,4 +1,8 @@
-def main() -> None:
+from fastapi import FastAPI
+from uneffable.api.routes import health
+
+
+def main():
     print("Hello from uneffable!")
 
 
